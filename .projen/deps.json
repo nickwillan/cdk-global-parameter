@@ -1,8 +1,12 @@
 {
   "dependencies": [
     {
-      "name": "@stylistic/eslint-plugin",
-      "version": "^2",
+      "name": "@aws-sdk/client-ssm",
+      "type": "build"
+    },
+    {
+      "name": "@biomejs/biome",
+      "version": "^2.5",
       "type": "build"
     },
     {
@@ -11,16 +15,7 @@
     },
     {
       "name": "@types/node",
-      "type": "build"
-    },
-    {
-      "name": "@typescript-eslint/eslint-plugin",
-      "version": "^8",
-      "type": "build"
-    },
-    {
-      "name": "@typescript-eslint/parser",
-      "version": "^8",
+      "version": "^26",
       "type": "build"
     },
     {
@@ -29,20 +24,7 @@
     },
     {
       "name": "commit-and-tag-version",
-      "version": "^12",
-      "type": "build"
-    },
-    {
-      "name": "eslint-import-resolver-typescript",
-      "type": "build"
-    },
-    {
-      "name": "eslint-plugin-import",
-      "type": "build"
-    },
-    {
-      "name": "eslint",
-      "version": "^9",
+      "version": "^13",
       "type": "build"
     },
     {
@@ -51,7 +33,7 @@
     },
     {
       "name": "jest-junit",
-      "version": "^16",
+      "version": "^17",
       "type": "build"
     },
     {
@@ -69,12 +51,12 @@
     },
     {
       "name": "jsii-rosetta",
-      "version": "5.8.x",
+      "version": "~6.0.0",
       "type": "build"
     },
     {
       "name": "jsii",
-      "version": "5.8.x",
+      "version": "~6.0.0",
       "type": "build"
     },
     {
@@ -91,16 +73,17 @@
     },
     {
       "name": "typescript",
+      "version": "^6.0.3",
       "type": "build"
     },
     {
       "name": "aws-cdk-lib",
-      "version": "^2.190.0",
+      "version": "^2.279.0",
       "type": "peer"
     },
     {
       "name": "constructs",
-      "version": "^10.4.2",
+      "version": "^10.5.0",
       "type": "peer"
     }
   ],
